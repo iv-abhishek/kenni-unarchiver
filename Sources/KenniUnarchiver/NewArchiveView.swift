@@ -117,7 +117,7 @@ struct NewArchiveView: View {
                 .fixedSize(horizontal: false, vertical: true)
 
             if !formats.contains(.rar) {
-                Text("RAR is a proprietary format, so only RARLAB's own rar program may create it. Install it from rarlab.com (or: brew install --cask rar) and RAR appears here.")
+                Text("RAR is a proprietary format, so only RARLAB's own rar program may create it. Download RAR for macOS from rarlab.com, copy its rar file into /usr/local/bin, and RAR appears here.")
                     .font(.caption)
                     .foregroundStyle(.secondary)
                     .fixedSize(horizontal: false, vertical: true)

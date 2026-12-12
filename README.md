@@ -20,7 +20,7 @@ A small, free and open-source macOS app that opens **RAR** archives (and ZIP, 7z
 
 ### About creating RAR files
 
-RAR is a proprietary format. Only RARLAB's own `rar` program is allowed to create RAR archives, and it is paid trialware, so this app cannot include it. If you install it yourself (from [rarlab.com](https://www.rarlab.com), or `brew install --cask rar`), **RAR** appears as a format in the New Archive window and the app uses your copy. Otherwise use 7z, which is open, compresses better and has the same AES-256 encryption.
+RAR is a proprietary format. Only RARLAB's own `rar` program is allowed to create RAR archives, and it is paid trialware, so this app cannot include it. If you install it yourself (download "RAR for macOS" from [rarlab.com](https://www.rarlab.com/download.htm) and copy the `rar` file into `/usr/local/bin` or `/opt/homebrew/bin`), **RAR** appears as a format in the New Archive window and the app uses your copy. Otherwise use 7z, which is open, compresses better and has the same AES-256 encryption.
 
 ## Install
 
